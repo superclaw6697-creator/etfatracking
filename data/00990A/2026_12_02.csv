@@ -1,0 +1,40 @@
+股票代號,個股名稱,投資比例(%),持有股數,Price
+MSFT,Microsoft(MSFT.US),6.46,"116,560",
+GOOGL,Alphabet - Class A Common Stock(GOOGL.US),5.57,"159,480",
+META,Meta(META.US),4.88,"64,600",
+AMZN,Amazon(AMZN.US),4.64,"151,860",
+2330,台積電(2330.TW),4.18,"518,000",2310.00
+SNOW,Snowflake(SNOW.US),3.47,"99,320",
+PLTR,Palantir Technologies(PLTR.US),3.21,"152,542",
+CRWD,CrowdStrike Holdings(CRWD.US),3.13,"115,363",
+APP,Applovin(APP.US),3.11,"62,440",
+PANW,Palo Alto(PANW.US),3.10,"67,000",
+NET,Cloudflare(NET.US),3.07,"79,260",
+GE,GE Aerospace(GE.US),2.98,"75,800",
+AVGO,Broadcom(AVGO.US),2.94,"73,720",
+2454,聯發科(2454.TW),2.84,"193,000",3925.00
+BE,Bloom Energy(BE.US),2.80,"105,653",
+U,Unity Software(U.US),2.71,"434,100",
+SHOP,Shopify(SHOP.US),2.67,"162,900",
+AMD,AMD(AMD.US),2.31,"42,699",
+FROG,JFrog(FROG.US),2.24,"170,308",
+LLY,Eli Lilly(LLY.US),2.14,"13,340",
+COHR,Coherent(COHR.US),1.97,"63,580",
+3017,奇鋐(3017.TW),1.95,"190,000",2830.00
+SMTC,Semtech(SMTC.US),1.93,"153,600",
+4004,Resonac(4004.JP),1.85,"179,800",
+ANET,Arista Networks(ANET.US),1.79,"78,500",
+6857,Advantest(6857.JP),1.73,"84,800",
+HWM,Howmet Aerospace(HWM.US),1.71,"65,100",
+TTWO,Take-Two(TTWO.US),1.69,"60,200",
+ALAB,Astera Labs(ALAB.US),1.56,"59,200",
+MU,Micron(MU.US),1.40,"16,425",
+6098,Recruit Holdings(6098.JP),1.26,"100,200",
+3443,創意(3443.TW),1.24,"57,000",6380.00
+DELL,Dell(DELL.US),1.06,"25,760",
+6787,Meiko Electronics(6787.JP),0.92,"116,600",
+ANT,Anthropic(ANT.US),0.82,"63,300",
+3711,日月光投控(3711.TW),0.77,"380,000",564.00
+2345,智邦(2345.TW),0.75,"128,000",1595.00
+STX,Seagate(STX.US),0.72,"10,440",
+7974,Nintendo(7974.JP),0.51,"80,400",
