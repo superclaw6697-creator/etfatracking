@@ -1,0 +1,40 @@
+股票代號,個股名稱,投資比例(%),持有股數,Price
+GOOGL,Alphabet - Class A Common Stock(GOOGL.US),5.37,"159,480",
+META,Meta(META.US),4.20,"58,040",
+2330,台積電(2330.TW),4.20,"518,000",2260.00
+AMZN,Amazon(AMZN.US),4.05,"135,660",
+SNOW,Snowflake(SNOW.US),3.72,"113,600",
+CRWD,CrowdStrike Holdings(CRWD.US),3.62,"115,363",
+PANW,Palo Alto(PANW.US),3.57,"67,000",
+NET,Cloudflare(NET.US),3.42,"79,260",
+PLTR,Palantir Technologies(PLTR.US),3.20,"152,542",
+BE,Bloom Energy(BE.US),2.99,"113,887",
+AVGO,Broadcom(AVGO.US),2.93,"73,720",
+APP,Applovin(APP.US),2.89,"62,440",
+4004,Resonac(4004.JP),2.76,"246,200",
+2454,聯發科(2454.TW),2.70,"193,000",3850.00
+SHOP,Shopify(SHOP.US),2.65,"162,900",
+U,Unity Software(U.US),2.53,"434,100",
+ANT,Anthropic(ANT.US),2.48,"177,600",
+AMD,AMD(AMD.US),2.42,"42,699",
+FROG,JFrog(FROG.US),2.34,"170,308",
+LLY,Eli Lilly(LLY.US),2.14,"13,340",
+3017,奇鋐(3017.TW),2.02,"190,000",2855.00
+SMTC,Semtech(SMTC.US),2.01,"153,600",
+COHR,Coherent(COHR.US),1.98,"63,580",
+MSFT,Microsoft(MSFT.US),1.95,"36,120",
+4062,IBIDEN(4062.JP),1.87,"399,100",
+ANET,Arista Networks(ANET.US),1.82,"78,500",
+6857,Advantest(6857.JP),1.81,"84,800",
+6787,Meiko Electronics(6787.JP),1.77,"199,500",
+TTWO,Take-Two(TTWO.US),1.59,"60,200",
+ALAB,Astera Labs(ALAB.US),1.49,"59,200",
+MU,Micron(MU.US),1.44,"16,425",
+3443,創意(3443.TW),1.32,"57,000",6730.00
+3711,日月光投控(3711.TW),1.26,"614,000",579.00
+2345,智邦(2345.TW),1.26,"210,000",1565.00
+DELL,Dell(DELL.US),1.12,"25,760",
+STX,Seagate(STX.US),0.70,"10,440",
+MRVL,Marvell(MRVL.US),0.51,"27,600",
+OKTA,Okta(OKTA.US),0.15,"5,644",
+8996,高力(8996.TW),0.06,"13,000",1305.00
