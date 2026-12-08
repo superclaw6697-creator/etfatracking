@@ -1,41 +1,42 @@
 股票代號,個股名稱,投資比例(%),持有股數,Price
-GOOGL,Alphabet - Class A Common Stock(GOOGL.US),5.40,"159,480",
-PANW,Palo Alto(PANW.US),4.75,"85,720",
-2330,台積電(2330.TW),4.21,"518,000",2140.00
-CRWD,CrowdStrike Holdings(CRWD.US),4.17,"131,263",
-SNOW,Snowflake(SNOW.US),3.96,"113,600",
-META,Meta(META.US),3.80,"51,160",
-NET,Cloudflare(NET.US),3.61,"79,260",
-AMZN,Amazon(AMZN.US),3.60,"118,980",
-PLTR,Palantir Technologies(PLTR.US),3.22,"152,542",
-BE,Bloom Energy(BE.US),2.91,"113,887",
-AVGO,Broadcom(AVGO.US),2.78,"73,720",
-SHOP,Shopify(SHOP.US),2.74,"162,900",
-2454,聯發科(2454.TW),2.67,"193,000",3725.00
-ANT,Anthropic(ANT.US),2.66,"177,600",
-4004,Resonac(4004.JP),2.55,"246,200",
-FROG,JFrog(FROG.US),2.43,"170,308",
-AMD,AMD(AMD.US),2.29,"42,699",
-LLY,Eli Lilly(LLY.US),2.26,"13,340",
-3443,創意(3443.TW),2.11,"87,000",6460.00
-3017,奇鋐(3017.TW),1.95,"190,000",2570.00
-MSFT,Microsoft(MSFT.US),1.93,"36,120",
-SMTC,Semtech(SMTC.US),1.92,"153,600",
-ANET,Arista Networks(ANET.US),1.83,"78,500",
-4062,IBIDEN(4062.JP),1.78,"399,100",
-6857,Advantest(6857.JP),1.75,"84,800",
-TTWO,Take-Two(TTWO.US),1.66,"60,200",
-6787,Meiko Electronics(6787.JP),1.59,"199,500",
-MU,Micron(MU.US),1.42,"16,425",
-APP,Applovin(APP.US),1.38,"30,080",
-285A,Kioxia Holdings(285A.JP),1.34,"187,000",
-3711,日月光投控(3711.TW),1.28,"614,000",542.00
-2345,智邦(2345.TW),1.18,"210,000",1455.00
-DELL,Dell(DELL.US),1.09,"25,760",
-8996,高力(8996.TW),1.06,"226,000",1190.00
-U,Unity Software(U.US),1.05,"177,300",
-2383,台光電(2383.TW),0.96,"60,000",4025.00
-COHR,Coherent(COHR.US),0.91,"31,500",
-STX,Seagate(STX.US),0.67,"10,440",
-OKTA,Okta(OKTA.US),0.66,"24,244",
+GOOGL,Alphabet - Class A Common Stock(GOOGL.US),5.64,"159,480",
+PANW,Palo Alto(PANW.US),4.79,"85,720",
+ANT,Anthropic(ANT.US),4.42,"311,200",
+PLTR,Palantir Technologies(PLTR.US),4.36,"199,842",
+2330,台積電(2330.TW),4.13,"518,000",2130.00
+META,Meta(META.US),4.09,"51,160",
+NET,Cloudflare(NET.US),4.02,"90,220",
+CRWD,CrowdStrike Holdings(CRWD.US),3.96,"131,263",
+SNOW,Snowflake(SNOW.US),3.94,"113,600",
+AMZN,Amazon(AMZN.US),3.73,"118,980",
+SHOP,Shopify(SHOP.US),2.94,"162,900",
+LLY,Eli Lilly(LLY.US),2.86,"16,290",
+AVGO,Broadcom(AVGO.US),2.81,"73,720",
+BE,Bloom Energy(BE.US),2.73,"113,887",
+2454,聯發科(2454.TW),2.68,"193,000",3775.00
+FROG,JFrog(FROG.US),2.33,"170,308",
+AMD,AMD(AMD.US),2.25,"42,699",
+3443,創意(3443.TW),2.09,"87,000",6390.00
+MSFT,Microsoft(MSFT.US),2.03,"36,120",
+ANET,Arista Networks(ANET.US),1.84,"78,500",
+3017,奇鋐(3017.TW),1.82,"190,000",2615.00
+TTWO,Take-Two(TTWO.US),1.72,"60,200",
+OKTA,Okta(OKTA.US),1.57,"61,044",
+4004,Resonac(4004.JP),1.49,"147,200",
+285A,Kioxia Holdings(285A.JP),1.45,"187,000",
+APP,Applovin(APP.US),1.44,"30,080",
+MU,Micron(MU.US),1.37,"16,425",
+3711,日月光投控(3711.TW),1.24,"614,000",538.00
+RBLX,Roblox(RBLX.US),1.12,"140,900",
+U,Unity Software(U.US),1.10,"177,300",
+DELL,Dell(DELL.US),1.06,"25,760",
+4062,IBIDEN(4062.JP),1.06,"238,100",
+6857,Advantest(6857.JP),1.06,"50,000",
+FFIV,F5(FFIV.US),1.03,"21,240",
+8996,高力(8996.TW),1.00,"226,000",1205.00
+COHR,Coherent(COHR.US),0.92,"31,500",
+2383,台光電(2383.TW),0.90,"60,000",3980.00
+SMTC,Semtech(SMTC.US),0.89,"71,600",
+6787,Meiko Electronics(6787.JP),0.86,"111,900",
+STX,Seagate(STX.US),0.65,"10,440",
 MRVL,Marvell(MRVL.US),0.50,"27,600",
