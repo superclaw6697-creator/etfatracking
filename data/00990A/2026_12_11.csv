@@ -1,0 +1,38 @@
+股票代號,個股名稱,投資比例(%),持有股數,Price
+GOOGL,Alphabet - Class A Common Stock(GOOGL.US),5.56,"159,480",
+META,Meta(META.US),5.13,"63,840",
+PANW,Palo Alto(PANW.US),4.82,"85,720",
+PLTR,Palantir Technologies(PLTR.US),4.65,"199,842",
+ANT,Anthropic(ANT.US),4.55,"311,200",
+2330,台積電(2330.TW),4.10,"518,000",2110.00
+SNOW,Snowflake(SNOW.US),4.10,"113,600",
+MSFT,Microsoft(MSFT.US),4.08,"72,160",
+CRWD,CrowdStrike Holdings(CRWD.US),3.99,"131,263",
+NET,Cloudflare(NET.US),3.89,"90,220",
+AMZN,Amazon(AMZN.US),3.78,"118,980",
+SHOP,Shopify(SHOP.US),3.62,"190,200",
+APP,Applovin(APP.US),3.34,"61,920",
+AVGO,Broadcom(AVGO.US),2.88,"73,720",
+LLY,Eli Lilly(LLY.US),2.83,"16,290",
+BE,Bloom Energy(BE.US),2.72,"113,887",
+2454,聯發科(2454.TW),2.60,"193,000",3795.00
+RBLX,Roblox(RBLX.US),2.33,"269,000",
+AMD,AMD(AMD.US),2.31,"42,699",
+FROG,JFrog(FROG.US),2.29,"170,308",
+3443,創意(3443.TW),2.18,"87,000",6570.00
+ANET,Arista Networks(ANET.US),1.89,"78,500",
+FFIV,F5(FFIV.US),1.57,"31,640",
+OKTA,Okta(OKTA.US),1.57,"61,044",
+MU,Micron(MU.US),1.50,"16,425",
+3711,日月光投控(3711.TW),1.21,"614,000",536.00
+U,Unity Software(U.US),1.18,"177,300",
+DDOG,Datadog(DDOG.US),1.08,"47,200",
+4004,Resonac(4004.JP),1.06,"100,200",
+4062,IBIDEN(4062.JP),1.04,"238,100",
+8996,高力(8996.TW),1.03,"226,000",1290.00
+NTSK,Netskope(NTSK.US),1.00,"236,400",
+COHR,Coherent(COHR.US),0.94,"31,500",
+SMTC,Semtech(SMTC.US),0.92,"71,600",
+2383,台光電(2383.TW),0.88,"60,000",3970.00
+6787,Meiko Electronics(6787.JP),0.84,"111,900",
+STX,Seagate(STX.US),0.69,"10,440",
