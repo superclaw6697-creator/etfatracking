@@ -1,0 +1,179 @@
+[
+  {
+    "etf_id": "00981A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00981A/2026_12_15.csv",
+    "prev_path": "/app/data/00981A/2026_12_14.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00988A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00988A/2026_12_15.csv",
+    "prev_path": "/app/data/00988A/2026_12_14.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00990A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00990A/2026_12_15.csv",
+    "prev_path": "/app/data/00990A/2026_12_14.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00991A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00991A/2026_12_15.csv",
+    "prev_path": "/app/data/00991A/2026_12_14.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00987A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00987A/2026_12_15.csv",
+    "prev_path": "/app/data/00987A/2026_12_14.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00993A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00993A/2026_12_15.csv",
+    "prev_path": "/app/data/00993A/2026_12_14.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00996A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00996A/2026_12_15.csv",
+    "prev_path": "/app/data/00996A/2026_12_14.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00982A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00982A/2026_12_15.csv",
+    "prev_path": "/app/data/00982A/2026_12_14.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00400A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00400A/2026_12_15.csv",
+    "prev_path": "/app/data/00400A/2026_12_14.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00401A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00401A/2026_12_15.csv",
+    "prev_path": "/app/data/00401A/2026_12_14.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00992A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00992A/2026_12_15.csv",
+    "prev_path": "/app/data/00992A/2026_12_14.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00403A",
+    "today": "2026-12-15",
+    "today_path": "/app/data/00403A/2026_12_15.csv",
+    "prev_path": "/app/data/00403A/2026_12_14.csv",
+    "added": [
+      {
+        "股票代號": "3533",
+        "個股名稱": "嘉澤(3533.TW)",
+        "投資比例(%)": "0.01",
+        "持有股數": "5,000",
+        "Price": "1430.00"
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "prev": {
+          "股票代號": "2059",
+          "個股名稱": "川湖(2059.TW)",
+          "投資比例(%)": "0.24",
+          "持有股數": "45,000",
+          "Price": "5830.00"
+        },
+        "today": {
+          "股票代號": "2059",
+          "個股名稱": "川湖(2059.TW)",
+          "投資比例(%)": "0.01",
+          "持有股數": "1,000",
+          "Price": "5540.00"
+        }
+      },
+      {
+        "prev": {
+          "股票代號": "6442",
+          "個股名稱": "光聖(6442.TW)",
+          "投資比例(%)": "0.05",
+          "持有股數": "60,000",
+          "Price": "870.00"
+        },
+        "today": {
+          "股票代號": "6442",
+          "個股名稱": "光聖(6442.TW)",
+          "投資比例(%)": "0.00",
+          "持有股數": "1,000",
+          "Price": "826.00"
+        }
+      },
+      {
+        "prev": {
+          "股票代號": "8046",
+          "個股名稱": "南電(8046.TW)",
+          "投資比例(%)": "0.55",
+          "持有股數": "1,150,000",
+          "Price": "516.00"
+        },
+        "today": {
+          "股票代號": "8046",
+          "個股名稱": "南電(8046.TW)",
+          "投資比例(%)": "0.00",
+          "持有股數": "1,000",
+          "Price": "483.50"
+        }
+      }
+    ],
+    "error": null
+  }
+]

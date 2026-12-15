@@ -1,0 +1,31 @@
+股票代號,個股名稱,投資比例(%),持有股數,Price
+META,Meta(META.US),5.70,"63,840",
+GOOGL,Alphabet - Class A Common Stock(GOOGL.US),5.56,"159,480",
+ANT,Anthropic(ANT.US),4.91,"311,200",
+PANW,Palo Alto(PANW.US),4.89,"85,720",
+PLTR,Palantir Technologies(PLTR.US),4.66,"199,842",
+MSFT,Microsoft(MSFT.US),4.12,"72,160",
+SHOP,Shopify(SHOP.US),3.98,"190,200",
+CRWD,CrowdStrike Holdings(CRWD.US),3.94,"131,263",
+SNOW,Snowflake(SNOW.US),3.91,"113,600",
+AMZN,Amazon(AMZN.US),3.90,"118,980",
+NET,Cloudflare(NET.US),3.62,"90,220",
+APP,Applovin(APP.US),3.60,"61,920",
+2330,台積電(2330.TW),3.56,"451,000",2000.00
+AVGO,Broadcom(AVGO.US),3.36,"73,720",
+RBLX,Roblox(RBLX.US),3.31,"356,000",
+LLY,Eli Lilly(LLY.US),2.91,"16,290",
+BE,Bloom Energy(BE.US),2.60,"113,887",
+FROG,JFrog(FROG.US),2.29,"170,308",
+ANET,Arista Networks(ANET.US),1.93,"78,500",
+U,Unity Software(U.US),1.72,"252,100",
+FFIV,F5(FFIV.US),1.64,"31,640",
+MU,Micron(MU.US),1.61,"16,425",
+OKTA,Okta(OKTA.US),1.55,"61,044",
+CSCO,Cisco(CSCO.US),1.13,"73,800",
+2454,聯發科(2454.TW),1.11,"81,000",3355.00
+8996,高力(8996.TW),1.08,"226,000",1100.00
+AMD,AMD(AMD.US),1.07,"19,659",
+3443,創意(3443.TW),1.04,"45,000",6005.00
+NTSK,Netskope(NTSK.US),1.03,"236,400",
+RPRX,Royalty Pharma(RPRX.US),0.80,"88,800",
