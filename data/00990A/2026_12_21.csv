@@ -1,0 +1,33 @@
+股票代號,個股名稱,投資比例(%),持有股數,Price
+ANT,Anthropic(ANT.US),7.42,"387,800",
+META,Meta(META.US),6.60,"75,040",
+PLTR,Palantir Technologies(PLTR.US),5.82,"230,642",
+PANW,Palo Alto(PANW.US),5.68,"94,440",
+GOOGL,Alphabet - Class A Common Stock(GOOGL.US),5.56,"159,480",
+NET,Cloudflare(NET.US),5.54,"119,820",
+BE,Bloom Energy(BE.US),4.66,"177,407",
+ANET,Arista Networks(ANET.US),4.30,"154,100",
+APP,Applovin(APP.US),4.28,"70,480",
+CRWD,CrowdStrike Holdings(CRWD.US),4.13,"131,263",
+AVGO,Broadcom(AVGO.US),4.09,"84,680",
+AMZN,Amazon(AMZN.US),3.88,"118,980",
+2330,台積電(2330.TW),3.57,"451,000",2195.00
+AMD,AMD(AMD.US),3.41,"53,819",
+NTSK,Netskope(NTSK.US),2.53,"521,700",
+FROG,JFrog(FROG.US),2.53,"170,308",
+SHOP,Shopify(SHOP.US),2.53,"123,600",
+MSFT,Microsoft(MSFT.US),2.02,"36,160",
+OKTA,Okta(OKTA.US),1.96,"70,844",
+CSCO,Cisco(CSCO.US),1.91,"117,996",
+FFIV,F5(FFIV.US),1.77,"31,640",
+MU,Micron(MU.US),1.64,"16,425",
+SNOW,Snowflake(SNOW.US),1.55,"42,600",
+8996,高力(8996.TW),1.55,"306,000",1395.00
+CLS,Celestica(CLS.US),1.49,"49,560",
+RBLX,Roblox(RBLX.US),1.45,"163,900",
+3443,創意(3443.TW),1.13,"45,000",6800.00
+2454,聯發科(2454.TW),1.10,"81,000",3830.00
+SMTC,Semtech(SMTC.US),1.02,"65,800",
+6324,Harmonic(6324.JP),0.51,"112,300",
+6787,Meiko Electronics(6787.JP),0.36,"44,300",
+LITE,Lumentum(LITE.US),0.12,"1,444",
