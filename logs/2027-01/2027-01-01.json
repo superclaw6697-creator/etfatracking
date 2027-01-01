@@ -1,0 +1,203 @@
+[
+  {
+    "etf_id": "00981A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00981A/2027_01_01.csv",
+    "prev_path": "/app/data/00981A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00988A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00988A/2027_01_01.csv",
+    "prev_path": "/app/data/00988A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00990A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00990A/2027_01_01.csv",
+    "prev_path": "/app/data/00990A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "prev": {
+          "股票代號": "6324",
+          "個股名稱": "Harmonic(6324.JP)",
+          "投資比例(%)": "0.88",
+          "持有股數": "163,600",
+          "Price": ""
+        },
+        "today": {
+          "股票代號": "6324",
+          "個股名稱": "Harmonic(6324.JP)",
+          "投資比例(%)": "1.34",
+          "持有股數": "259,100",
+          "Price": ""
+        }
+      },
+      {
+        "prev": {
+          "股票代號": "CSCO",
+          "個股名稱": "Cisco(CSCO.US)",
+          "投資比例(%)": "1.96",
+          "持有股數": "117,996",
+          "Price": ""
+        },
+        "today": {
+          "股票代號": "CSCO",
+          "個股名稱": "Cisco(CSCO.US)",
+          "投資比例(%)": "2.23",
+          "持有股數": "132,996",
+          "Price": ""
+        }
+      },
+      {
+        "prev": {
+          "股票代號": "FFIV",
+          "個股名稱": "F5(FFIV.US)",
+          "投資比例(%)": "1.78",
+          "持有股數": "31,640",
+          "Price": ""
+        },
+        "today": {
+          "股票代號": "FFIV",
+          "個股名稱": "F5(FFIV.US)",
+          "投資比例(%)": "2.05",
+          "持有股數": "36,080",
+          "Price": ""
+        }
+      },
+      {
+        "prev": {
+          "股票代號": "NTSK",
+          "個股名稱": "Netskope(NTSK.US)",
+          "投資比例(%)": "2.66",
+          "持有股數": "521,700",
+          "Price": ""
+        },
+        "today": {
+          "股票代號": "NTSK",
+          "個股名稱": "Netskope(NTSK.US)",
+          "投資比例(%)": "3.12",
+          "持有股數": "570,600",
+          "Price": ""
+        }
+      },
+      {
+        "prev": {
+          "股票代號": "OKTA",
+          "個股名稱": "Okta(OKTA.US)",
+          "投資比例(%)": "2.65",
+          "持有股數": "88,844",
+          "Price": ""
+        },
+        "today": {
+          "股票代號": "OKTA",
+          "個股名稱": "Okta(OKTA.US)",
+          "投資比例(%)": "3.01",
+          "持有股數": "97,144",
+          "Price": ""
+        }
+      }
+    ],
+    "error": null
+  },
+  {
+    "etf_id": "00991A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00991A/2027_01_01.csv",
+    "prev_path": "/app/data/00991A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00987A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00987A/2027_01_01.csv",
+    "prev_path": "/app/data/00987A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00993A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00993A/2027_01_01.csv",
+    "prev_path": "/app/data/00993A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00996A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00996A/2027_01_01.csv",
+    "prev_path": "/app/data/00996A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00982A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00982A/2027_01_01.csv",
+    "prev_path": "/app/data/00982A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00400A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00400A/2027_01_01.csv",
+    "prev_path": "/app/data/00400A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00401A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00401A/2027_01_01.csv",
+    "prev_path": "/app/data/00401A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00992A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00992A/2027_01_01.csv",
+    "prev_path": "/app/data/00992A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  },
+  {
+    "etf_id": "00403A",
+    "today": "2027-01-01",
+    "today_path": "/app/data/00403A/2027_01_01.csv",
+    "prev_path": "/app/data/00403A/2026_12_31.csv",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "error": null
+  }
+]
